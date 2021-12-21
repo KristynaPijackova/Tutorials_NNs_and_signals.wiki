@@ -28,3 +28,12 @@ http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
 https://www.theaidream.com/post/introduction-to-rnn-and-lstm
+
+How to count number of parameters?
+
+https://towardsdatascience.com/counting-no-of-parameters-in-deep-learning-models-by-hand-8f1716241889#9fe4
+
+
+What are units in LSTM/GRU
+
+https://tung2389.github.io/coding-note/unitslstm
